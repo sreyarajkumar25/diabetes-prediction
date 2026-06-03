@@ -1,0 +1,10 @@
+{
+  "model": "random_forest",
+  "best_params": {
+    "clf__max_depth": 5,
+    "clf__min_samples_split": 2,
+    "clf__n_estimators": 200
+  },
+  "cv_roc_auc": 0.8424619716152897,
+  "val_roc_auc": 0.8318699186991869
+}

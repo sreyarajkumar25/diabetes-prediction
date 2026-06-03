@@ -1,0 +1,10 @@
+{
+  "model": "svm",
+  "best_params": {
+    "clf__C": 0.1,
+    "clf__gamma": "scale",
+    "clf__kernel": "linear"
+  },
+  "cv_roc_auc": 0.8362326497795607,
+  "val_roc_auc": 0.8328455284552846
+}

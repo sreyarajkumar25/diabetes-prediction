@@ -1,0 +1,9 @@
+{
+  "model": "logistic_regression",
+  "best_params": {
+    "clf__C": 0.1,
+    "clf__solver": "liblinear"
+  },
+  "cv_roc_auc": 0.8377597931373675,
+  "val_roc_auc": 0.8299186991869919
+}
